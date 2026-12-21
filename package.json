@@ -107,7 +107,7 @@
     "knip": "^6.45.1",
     "lint-staged": "^17.0.0",
     "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009",
     "pkg-pr-new": "^0.0.95",
     "publint": "^0.3.16",
